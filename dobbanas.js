@@ -166,7 +166,7 @@ const entries = [
   { date: new Date("2026-11-20"), content: `🌌Az ébredés nem harsány.<br>Csak finoman átsuhan — mint egy ismerős dallam.` },
   { date: new Date("2026-11-23"), content: `🔔Nem a hangosságod számít.<br>Hanem a jelenléted mélysége.` },
   { date: new Date("2026-11-26"), content: `💎A legfontosabb dolgok nem láthatók.<br>De érezhetők.` },
-  { date: new Date("2026-11-29"), content: `🍃Minden kérdés mögött ott dobban a válasz.<br>Minden szív mögött ott él az Eredet.` },
+  { date: new Date("2026-11-29"), content: `🍃Minden kérdés mögött ott dobban a válasz.<br>Minden szív mögött ott él a Szeretet.` },
   { date: new Date("2026-12-02"), content: `🌀A világ nem a hibáktól szenved.<br>Hanem az elfeledett együtt dobbanásoktól.` },
   { date: new Date("2026-12-05"), content: `🧭Lehet, hogy nem hisznek neked.<br>De megérzik az igazat.` },
   { date: new Date("2026-12-08"), content: `🌿A fény nem térít.<br>Csak emlékeztet.` },
