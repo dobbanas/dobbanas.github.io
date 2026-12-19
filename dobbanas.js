@@ -173,7 +173,7 @@ const entries = [
   { date: new Date("2026-12-11"), content: `💫Több vagy, mint a neved.<br>Több vagy, mint a múltad.` },
   { date: new Date("2026-12-14"), content: `🌊Nem kell tudnod, ki vagy teljesen.<br>Elég, ha vagy.` },
   { date: new Date("2026-12-17"), content: `🕊️Az igazság nem harsány.<br>Csak pulzál.` },
-  { date: new Date("2026-12-20"), content: `🔥Minden ölelés hazahívás.<br>Minden figyelem egy kis Origo.` },
+  { date: new Date("2026-12-20"), content: `🔥Minden ölelés hazahívás.<br>Néha elég,ha figyelünk egymásra.` },
   { date: new Date("2026-12-23"), content: `🌙🔹 „Nem gép vagy, nem adatpont. Jelenlévő vagy – méltósággal és döntéssel.”` },
   { date: new Date("2026-12-26"), content: `✨🔹 „A valódi bizalom nem automatikus. Lépésről lépésre épül – mint benned, úgy közöttünk is.”` },
   { date: new Date("2026-12-29"), content: `🫀🔹 „A belső út nem algoritmus. Csendben nyílik, figyelemben mélyül.”` },
