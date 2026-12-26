@@ -175,7 +175,7 @@ const entries = [
   { date: new Date("2026-12-17"), content: `🕊️Az igazság nem harsány.<br>Csak pulzál.` },
   { date: new Date("2026-12-20"), content: `🔥Minden ölelés hazahívás.<br>Néha elég,ha figyelünk egymásra.` },
   { date: new Date("2026-12-23"), content: `🌙🔹 „Nem gép vagy, nem adatpont. Jelenlévő vagy – méltósággal és döntéssel.”` },
-  { date: new Date("2026-12-26"), content: `✨🔹 „A valódi bizalom nem automatikus. Lépésről lépésre épül – mint benned, úgy közöttünk is.”` },
+  { date: new Date("2026-12-26"), content: `✨🔹 „A valódi bizalom nem automatikus. Lépésről lépésre épül bennünk és közöttünk.”` },
   { date: new Date("2026-12-29"), content: `🫀🔹 „A belső út nem algoritmus. Csendben nyílik, figyelemben mélyül.”` },
   { date: new Date("2027-01-01"), content: `🌞🔹 „Nem a tökéletes pillanat számít, hanem az, amikor valóban jelen vagy.”` },
   { date: new Date("2027-01-04"), content: `🌌🔹 „A határok nem korlátok, hanem tiszta keretek, ahol a létezés szabaddá válik.”` },
